@@ -1,24 +1,35 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="vi">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Đăng nhập</title>
+    <title>Đăng nhập - StudyConnect</title>
     <link rel="stylesheet" href="Dang_nhap.css">
 </head>
 <body>
     <main>
-        <h1>StudyConnect</h1>
+        <h1>🎓 StudyConnect</h1>
         <p>Tiếp tục hành trình học tập của bạn</p>
-        <label for="Ten_dang_nhap">Tên đăng nhập</label>
-            <input type="text" name="Ten_dang_nhap" id="Ten_dang_nhap" placeholder="✉  Nhập tên đăng nhập">
-        <label for="Mat_khau">Mật khẩu</label>
-        <input type="password" name="Mat_khau" id="Mat_khau" placeholder="🔒 Nhập mật khẩu">
-            <button>Đăng nhập</button>
-        <div class="Hoac"><hr>Hoặc<hr></div>
-        <a href="Dang_ky" class="Dang_ky">Chưa có tài khoản? Đăng ký ngay</a>
+
+        <form action="../Trang chủ/Trang_chu.html">
+            <label for="Ten_dang_nhap">Tên đăng nhập</label>
+            <input type="text" name="Ten_dang_nhap" id="Ten_dang_nhap" placeholder="✉ Nhập tên đăng nhập" required>
+
+            <label for="Mat_khau">Mật khẩu</label>
+            <input type="password" name="Mat_khau" id="Mat_khau" placeholder="🔒 Nhập mật khẩu" required>
+
+            <button type="submit">Đăng nhập</button>
+        </form>
+
+        <div class="Hoac">
+            <hr>
+            <span>Hoặc</span>
+            <hr>
+        </div>
+
+        <a href="../Đăng Ký/Dang_ky.html" class="Dang_ky">Chưa có tài khoản? Đăng ký ngay</a>
     </main>
+
     <footer>© 2026 StudyConnect — Hệ thống học tập.</footer>
-<script src="Dang_nhap.js"></script>
-    </body>
+</body>
 </html>

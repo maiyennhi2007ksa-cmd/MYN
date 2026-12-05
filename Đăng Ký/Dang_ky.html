@@ -3,23 +3,26 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Đăng ký</title>
+    <title>Đăng ký - StudyConnect</title>
     <link rel="stylesheet" href="Dang_ky.css">
 </head>
 <body>
     <main>
-        <h1>StudyConnect</h1>
+        <h1>🎓 StudyConnect</h1>
         <p>Tạo tài khoản để bắt đầu hành trình học tập</p>
 
-        <label for="Ho_ten">Họ và tên</label>
-        <input type="text" name="Ho_ten" id="Ho_ten" placeholder="Nhập họ và tên">
+        <form action="../Đăng nhập/Dang_nhap.html">
+            <label for="Ho_ten">Họ và tên</label>
+            <input type="text" name="Ho_ten" id="Ho_ten" placeholder="Nhập họ và tên" required>
 
-        <label for="Ten_dang_nhap">Tên đăng nhập</label>
-        <input type="text" name="Ten_dang_nhap" id="Ten_dang_nhap" placeholder="✉  Nhập tên đăng nhập">
+            <label for="Ten_dang_nhap">Tên đăng nhập</label>
+            <input type="text" name="Ten_dang_nhap" id="Ten_dang_nhap" placeholder="✉ Nhập tên đăng nhập" required>
 
-        <label for="Mat_khau">Mật khẩu</label>
-        <input type="password" name="Mat_khau" id="Mat_khau" placeholder="🔒 Nhập mật khẩu">
-        <button>Đăng ký</button>
+            <label for="Mat_khau">Mật khẩu</label>
+            <input type="password" name="Mat_khau" id="Mat_khau" placeholder="🔒 Nhập mật khẩu" required>
+
+            <button type="submit">Đăng ký</button>
+        </form>
 
         <div class="Hoac">
             <hr>
@@ -27,7 +30,7 @@
             <hr>
         </div>
 
-        <a href="Dang_nhap.html" class="Dang_nhap">Đã có tài khoản? Đăng nhập ngay</a>
+        <a href="../Đăng nhập/Dang_nhap.html" class="Dang_nhap">Đã có tài khoản? Đăng nhập ngay</a>
     </main>
 
     <footer>© 2026 StudyConnect — Hệ thống học tập.</footer>

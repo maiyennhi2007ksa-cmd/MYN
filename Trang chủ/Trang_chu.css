@@ -196,9 +196,14 @@ main {
 .Banner_hinh {
     display: flex;
     align-items: center;
-    gap: 6px;
-    font-size: 36px;
+    gap: 8px;
     flex-shrink: 0;
+}
+
+.Anh_banner {
+    width: 48px;
+    height: 48px;
+    object-fit: contain;
 }
 
 .Khoi_du_lieu {
