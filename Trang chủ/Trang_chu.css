@@ -1,0 +1,447 @@
+* {
+    font-family: Arial, sans-serif;
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background-color: #e9f2fa;
+    color: #153e5c;
+    min-height: 100vh;
+}
+
+.Khung {
+    display: flex;
+    width: 100%;
+    min-height: 100vh;
+    background-color: #ffffff;
+}
+
+aside {
+    position: sticky;
+    top: 0;
+    align-self: flex-start;
+    width: 245px;
+    flex-shrink: 0;
+    height: 100vh;
+    overflow-y: auto;
+    background-color: #f4f9fd;
+    border-right: 1px solid #dde9f2;
+    padding: 22px 14px;
+    display: flex;
+    flex-direction: column;
+}
+
+.Logo_brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 4px 8px 30px;
+    flex-shrink: 0;
+}
+
+.Icon_brand {
+    font-size: 26px;
+    line-height: 1;
+}
+
+.Ten_brand {
+    font-size: 20px;
+    font-weight: bold;
+    color: #16446b;
+}
+
+nav {
+    display: flex;
+    flex-direction: column;
+}
+
+nav a {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+    color: #355d7a;
+    padding: 12px 12px;
+    margin-bottom: 6px;
+    border-radius: 8px;
+    font-size: 14px;
+    flex-shrink: 0;
+}
+
+.Icon_menu {
+    width: 18px;
+    height: 18px;
+    object-fit: contain;
+    flex-shrink: 0;
+}
+
+.Icon_nho {
+    width: 16px;
+    height: 16px;
+    object-fit: contain;
+}
+
+nav a:hover,
+nav .Dang_chon {
+    background-color: #dceeff;
+    color: #2676d4;
+    font-weight: bold;
+}
+
+.Dang_xuat {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: auto;
+    padding: 12px;
+    color: #d95353;
+    text-decoration: none;
+    font-size: 14px;
+    border-radius: 8px;
+    flex-shrink: 0;
+}
+
+.Dang_xuat:hover {
+    background-color: #fff2f2;
+}
+
+main {
+    flex: 1;
+    min-width: 0;
+    padding: 20px 30px 32px;
+}
+
+.Thanh_tren {
+    display: grid;
+    grid-template-columns: 76px 1fr 76px;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 20px;
+}
+
+.O_tim_kiem {
+    grid-column: 2;
+    justify-self: center;
+    width: 100%;
+    max-width: 540px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    background-color: #f6fafe;
+    border: 1px solid #dce8f0;
+    border-radius: 8px;
+    padding: 8px 14px;
+}
+
+.O_tim_kiem input {
+    width: 100%;
+    border: none;
+    outline: none;
+    background: transparent;
+    font-size: 13px;
+    color: #153e5c;
+}
+
+.Nhom_tien_ich {
+    grid-column: 3;
+    justify-self: end;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.Nut_tron {
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    border: 1px solid #dce8f0;
+    background-color: #ffffff;
+    color: #153e5c;
+    text-decoration: none;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 14px;
+}
+
+.Nut_tron:hover {
+    background-color: #f0f6fc;
+}
+
+.Banner_chao_mung {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: linear-gradient(90deg, #e7f3fc 0%, #f5faff 100%);
+    border: 1px solid #d4e7f7;
+    border-radius: 12px;
+    padding: 22px 26px;
+    margin-bottom: 24px;
+}
+
+.Banner_chu h2 {
+    margin: 0 0 6px;
+    font-size: 20px;
+    color: #153e5c;
+}
+
+.Banner_chu p {
+    margin: 0;
+    font-size: 13px;
+    color: #5b7e99;
+}
+
+.Banner_hinh {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 36px;
+    flex-shrink: 0;
+}
+
+.Khoi_du_lieu {
+    margin-bottom: 24px;
+}
+
+.Dau_khoi {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 12px;
+}
+
+.Dau_khoi h3 {
+    margin: 0;
+    font-size: 16px;
+    color: #153e5c;
+}
+
+.Link_xem_tat_ca {
+    text-decoration: none;
+    font-size: 13px;
+    color: #3c84ec;
+    font-weight: bold;
+}
+
+.Link_xem_tat_ca:hover {
+    text-decoration: underline;
+}
+
+.Danh_sach_bai {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.Dong_bai {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 16px;
+    border: 1px solid #dce6ee;
+    border-radius: 10px;
+    background-color: #ffffff;
+}
+
+.Dong_bai:hover {
+    border-color: #c2d9ec;
+    background-color: #fcfefe;
+}
+
+.Avatar {
+    width: 36px;
+    height: 36px;
+    flex-shrink: 0;
+    border-radius: 50%;
+    background-color: #e1eaf3;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.Noi_dung_chinh {
+    flex: 1;
+    min-width: 0;
+}
+
+.Tieu_de_bai {
+    display: block;
+    text-decoration: none;
+    color: #153e5c;
+    font-size: 14px;
+    font-weight: bold;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.Tieu_de_bai:hover {
+    color: #3c84ec;
+}
+
+.Thong_tin_phu {
+    margin: 3px 0 0;
+    font-size: 12px;
+    color: #8499aa;
+}
+
+.Chi_so {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    font-size: 12px;
+    color: #6b879c;
+    flex-shrink: 0;
+}
+
+.Nut_ba_cham {
+    border: none;
+    background: transparent;
+    color: #8499aa;
+    cursor: pointer;
+    padding: 4px 8px;
+    border-radius: 6px;
+    font-size: 13px;
+}
+
+.Nut_ba_cham:hover {
+    background-color: #eff5fa;
+    color: #153e5c;
+}
+
+.Luoi_tai_lieu {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 14px;
+}
+
+.The_tai_lieu {
+    border: 1px solid #dce6ee;
+    border-radius: 10px;
+    padding: 14px;
+    background-color: #ffffff;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    min-height: 122px;
+}
+
+.The_tai_lieu:hover {
+    border-color: #c2d9ec;
+}
+
+.Nhan_dinh_dang {
+    width: fit-content;
+    padding: 3px 8px;
+    border-radius: 5px;
+    font-size: 10px;
+    font-weight: bold;
+    color: #ffffff;
+    letter-spacing: 0.4px;
+}
+
+.pdf {
+    background-color: #df5454;
+}
+
+.docx {
+    background-color: #3a7fe0;
+}
+
+.xlsx {
+    background-color: #2a9d62;
+}
+
+.pptx {
+    background-color: #e07a38;
+}
+
+.Ten_tai_lieu {
+    font-size: 13px;
+    font-weight: bold;
+    color: #153e5c;
+    line-height: 1.35;
+}
+
+.Dung_luong {
+    font-size: 11px;
+    color: #8499aa;
+    margin-top: auto;
+}
+
+@media (max-width: 960px) {
+    .Luoi_tai_lieu {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 700px) {
+    .Khung {
+        flex-direction: column;
+    }
+
+    aside {
+        position: static;
+        width: 100%;
+        height: auto;
+        overflow-y: visible;
+        border-right: none;
+        border-bottom: 1px solid #dde9f2;
+        padding: 12px;
+    }
+
+    .Logo_brand {
+        padding-bottom: 12px;
+    }
+
+    nav {
+        flex-direction: row;
+        flex-wrap: wrap;
+        gap: 6px;
+    }
+
+    nav a {
+        margin-bottom: 0;
+        padding: 8px 10px;
+        font-size: 13px;
+    }
+
+    .Dang_xuat {
+        margin-top: 10px;
+        padding: 8px 10px;
+    }
+
+    main {
+        padding: 15px;
+    }
+
+    .Thanh_tren {
+        grid-template-columns: 1fr auto;
+    }
+
+    .O_tim_kiem {
+        grid-column: 1;
+        justify-self: stretch;
+        max-width: none;
+    }
+
+    .Nhom_tien_ich {
+        grid-column: 2;
+    }
+
+    .Banner_chao_mung {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+
+    .Chi_so {
+        display: none;
+    }
+
+    .Luoi_tai_lieu {
+        grid-template-columns: 1fr;
+    }
+}

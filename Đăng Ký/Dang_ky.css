@@ -1,0 +1,119 @@
+*{
+    font-family: Arial;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #daecfa;
+    color: #154569;
+    margin: 0;
+    min-height: 750px;
+
+    background-image:
+        linear-gradient(to right, #b5cbd9 1px, transparent 1px),
+        linear-gradient(to bottom, #b5cbd9 1px, transparent 1px);
+    background-size: 30px 30px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+main {
+    background-color: white;
+    width: 420px;
+    padding: 35px;
+    border-radius: 12px;
+}
+
+h1 {
+    text-align: center;
+    margin: 0 0 10px;
+    font-size: 30px;
+}
+
+p {
+    text-align: center;
+    margin: 0 0 25px;
+    color: #66849a;
+    font-size: 14px;
+}
+
+label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+input {
+    width: 100%;
+    height: 42px;
+    border-radius: 8px;
+    border: 1px solid #b5cbd9;
+    padding: 10px;
+    margin-bottom: 18px;
+    outline: none;
+}
+
+input:focus {
+    border-color: #4389F5;
+}
+
+button {
+    width: 100%;
+    height: 42px;
+    border-radius: 8px;
+    border: none;
+    background-color: #4389F5;
+    color: white;
+    font-weight: bold;
+    font-size: 15px;
+    margin-top: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #2672e8;
+}
+
+.Hoac {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin: 22px 0;
+    font-size: 13px;
+}
+
+hr {
+    flex: 1;
+    border: none;
+    border-top: 1px solid #d5e0e8;
+}
+
+.Dang_nhap {
+    display: block;
+    text-decoration: none;
+    color: #4389F5;
+    font-size: 13px;
+    text-align: center;
+}
+
+.Dang_nhap:hover {
+    text-decoration: underline;
+}
+
+footer {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 12px;
+    color: #66849a;
+}
+
+@media (max-width: 450px) {
+    main {
+        width: 90%;
+        padding: 25px;
+    }
+}

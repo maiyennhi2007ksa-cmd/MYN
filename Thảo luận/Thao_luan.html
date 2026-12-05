@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thảo luận - StudyConnect</title>
+    <link rel="stylesheet" href="Thao_luan.css">
+</head>
+<body>
+    <div class="Khung">
+        <aside>
+            <div class="Logo_brand">
+                <span class="Icon_brand">🎓</span>
+                <span class="Ten_brand">StudyConnect</span>
+            </div>
+
+            <nav>
+                <a href="Trang_chu.html">
+                    <img src="https://cdn-icons-png.flaticon.com/128/3917/3917014.png" class="Icon_menu" alt="">
+                    <span>Trang chủ</span>
+                </a>
+                <a href="Thao_luan.html" class="Dang_chon">
+                    <img src="https://cdn-icons-png.flaticon.com/128/3916/3916603.png" class="Icon_menu" alt="">
+                    <span>Thảo luận</span>
+                </a>
+                <a href="Tai_lieu.html">
+                    <img src="https://cdn-icons-png.flaticon.com/128/3914/3914193.png" class="Icon_menu" alt="">
+                    <span>Tài liệu</span>
+                </a>
+                <a href="Ban_be.html">
+                    <img src="https://cdn-icons-png.flaticon.com/128/3914/3914353.png" class="Icon_menu" alt="">
+                    <span>Bạn bè</span>
+                </a>
+                <a href="Ca_nhan.html">
+                    <img src="https://cdn-icons-png.flaticon.com/128/3917/3917559.png" class="Icon_menu" alt="">
+                    <span>Cá nhân</span>
+                </a>
+            </nav>
+
+            <a href="Dang_nhap.html" class="Dang_xuat">
+                <img src="https://cdn-icons-png.flaticon.com/128/3917/3917349.png" class="Icon_menu" alt="">
+                <span>Đăng xuất</span>
+            </a>
+        </aside>
+
+        <main>
+            <header class="Thanh_tren">
+                <h2 class="Tieu_de_trang">Thảo luận</h2>
+
+                <div class="O_tim_kiem">
+                    <span class="Kinh_lup">🔍</span>
+                    <input type="text" placeholder="Tìm kiếm bài thảo luận theo từ khóa, chủ đề...">
+                </div>
+
+                <div class="Nhom_tien_ich">
+                    <button type="button" class="Nut_tron" title="Thông báo">🔔</button>
+                    <a href="Ca_nhan.html" class="Nut_tron" title="Hồ sơ cá nhân">
+                        <img src="https://cdn-icons-png.flaticon.com/128/3917/3917559.png" class="Icon_nho" alt="">
+                    </a>
+                </div>
+            </header>
+
+            <section class="Khung_dang_bai">
+                <div class="Dong_dang">
+                    <div class="Avatar">
+                        <img src="https://cdn-icons-png.flaticon.com/128/3917/3917559.png" class="Icon_nho" alt="">
+                    </div>
+                    <div class="O_nhap_bai">
+                        <input type="text" placeholder="Tiêu đề bài thảo luận...">
+                        <textarea placeholder="Bạn đang nghĩ gì?"></textarea>
+                    </div>
+                </div>
+
+                <div class="Cong_cu">
+                    <div class="Nhom_tuy_chon">
+                        <button type="button">▧ Đính kèm (ảnh/video)</button>
+                        <select name="PhamVi">
+                            <option value="Public">◎ Công khai</option>
+                            <option value="Friends">♧ Bạn bè</option>
+                            <option value="Only Me">🔒 Chỉ mình tôi</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="Nut_dang">Đăng</button>
+                </div>
+            </section>
+
+            <section class="Danh_sach_bai">
+                <div class="Thanh_loc_bai">
+                    <h3 class="Tieu_de_muc">Bài viết mới</h3>
+
+                    <div class="Nhom_tab_loc">
+                        <button type="button" class="Tab_loc Dang_loc">Tất cả</button>
+                        <button type="button" class="Tab_loc">Public</button>
+                        <button type="button" class="Tab_loc">Friends</button>
+                        <button type="button" class="Tab_loc">Only Me</button>
+                    </div>
+
+                    <select class="Bo_loc_sap_xep">
+                        <option value="moi_nhat">Mới nhất</option>
+                        <option value="huu_ich">Hữu ích nhất</option>
+                        <option value="quan_tam">Quan tâm nhiều</option>
+                    </select>
+                </div>
+
+                <article class="Bai_thao_luan">
+                    <div class="Dau_bai">
+                        <div class="Thong_tin_bai">
+                            <div class="Avatar">
+                                <img src="https://cdn-icons-png.flaticon.com/128/3917/3917559.png" class="Icon_nho" alt="">
+                            </div>
+                            <div class="Nguoi_dang">
+                                <b>Nguyễn Văn A</b>
+                                <p>2 giờ trước · Công khai</p>
+                            </div>
+                        </div>
+                        <button type="button" class="Nut_ba_cham" title="Tùy chọn">•••</button>
+                    </div>
+
+                    <h4 class="Tieu_de_bai">Xin tài liệu ôn thi Cấu trúc dữ liệu</h4>
+                    <div class="Noi_dung_bai">
+                        Có ai biết tài liệu ôn thi giữa kỳ môn Cấu trúc dữ liệu không ạ? Mình đang cần tổng hợp phần cây nhị phân và đồ thị.
+                    </div>
+
+                    <div class="Tuong_tac">
+                        <div class="Nhom_like_dislike">
+                            <button type="button" class="Nut_tuong_tac">👍 Like (12)</button>
+                            <button type="button" class="Nut_tuong_tac">👎 Dislike (1)</button>
+                        </div>
+                        <button type="button" class="Nut_tuong_tac">💬 Bình luận (3)</button>
+                    </div>
+
+                    <div class="Khung_binh_luan_mau">
+                        <div class="Avatar_nho">
+                            <img src="https://cdn-icons-png.flaticon.com/128/3917/3917559.png" class="Icon_rat_nho" alt="">
+                        </div>
+                        <div class="Noi_dung_bl">
+                            <b>Mai Yến Nhi</b>
+                            <p>Mình có file tóm tắt chương cây và đồ thị nhé, để mình gửi qua mục Tài liệu.</p>
+                            <span>1 giờ trước · Trả lời</span>
+                        </div>
+                    </div>
+
+                    <div class="O_viet_binh_luan">
+                        <input type="text" placeholder="Viết bình luận...">
+                        <button type="button" class="Nut_gui_bl">Gửi</button>
+                    </div>
+                </article>
+
+                <article class="Bai_thao_luan">
+                    <div class="Dau_bai">
+                        <div class="Thong_tin_bai">
+                            <div class="Avatar">
+                                <img src="https://cdn-icons-png.flaticon.com/128/3917/3917559.png" class="Icon_nho" alt="">
+                            </div>
+                            <div class="Nguoi_dang">
+                                <b>Trần Thị B</b>
+                                <p>4 giờ trước · Bạn bè</p>
+                            </div>
+                        </div>
+                        <button type="button" class="Nut_ba_cham" title="Tùy chọn">•••</button>
+                    </div>
+
+                    <h4 class="Tieu_de_bai">Chia sẻ trang web luyện thuật toán</h4>
+                    <div class="Noi_dung_bai">
+                        Mình mới tìm được một trang web học lập trình và luyện bài tập theo từng chủ đề rất hay, mọi người thử xem nhé!
+                    </div>
+
+                    <div class="Tuong_tac">
+                        <div class="Nhom_like_dislike">
+                            <button type="button" class="Nut_tuong_tac">👍 Like (8)</button>
+                            <button type="button" class="Nut_tuong_tac">👎 Dislike (0)</button>
+                        </div>
+                        <button type="button" class="Nut_tuong_tac">💬 Bình luận (1)</button>
+                    </div>
+
+                    <div class="O_viet_binh_luan">
+                        <input type="text" placeholder="Viết bình luận...">
+                        <button type="button" class="Nut_gui_bl">Gửi</button>
+                    </div>
+                </article>
+            </section>
+        </main>
+    </div>
+</body>
+</html>
