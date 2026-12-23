@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trang chủ - StudyConnect</title>
+    <link rel="stylesheet" href="../Chung_khung.css">
+    <link rel="stylesheet" href="Trang_chu.css">
+</head>
+<body>
+    <div class="Khung">
+        <aside id="sidebar"></aside>
+
+        <main>
+            <header class="Thanh_tren">
+                <h2 class="Tieu_de_trang">Trang chủ</h2>
+                <div class="O_tim_kiem">
+                    <span>🔍</span>
+                    <input type="text" id="oTimKiem" placeholder="Tìm kiếm bài viết, tài liệu...">
+                </div>
+                <div class="Nhom_tien_ich">
+                    <button type="button" class="Nut_tron" title="Thông báo">🔔</button>
+                    <a href="../Ca_nhan/Ca_nhan.html" class="Nut_tron" title="Hồ sơ">
+                        <img src="https://cdn-icons-png.flaticon.com/128/3917/3917559.png" class="Icon_nho" alt="">
+                    </a>
+                </div>
+            </header>
+
+            <section class="Banner_chao_mung">
+                <div class="Banner_chu">
+                    <h2 id="loiChao">Xin chào!</h2>
+                    <p id="moTaLoiChao">Chào mừng bạn đến với StudyConnect.</p>
+                </div>
+            </section>
+
+            <!-- BÀI THẢO LUẬN GẦN ĐÂY -->
+            <section class="Khoi_du_lieu">
+                <div class="Dau_khoi">
+                    <h3>Bài thảo luận gần đây</h3>
+                    <a href="../Thao_luan/Thao_luan.html" class="Link_xem_tat_ca">
+                        Xem tất cả →
+                    </a>
+                </div>
+                <div class="Danh_sach_bai_gon" id="danhSachBaiGanDay"></div>
+            </section>
+
+            <!-- TÀI LIỆU ĐỀ XUẤT: LẤY ĐỘNG TỪ TRANG TÀI LIỆU, KHÔNG VIẾT CỨNG -->
+            <section class="Khoi_du_lieu">
+                <div class="Dau_khoi">
+                    <h3>Tài liệu được đề xuất</h3>
+                    <a href="../Tai_lieu/Tai_lieu.html" class="Link_xem_tat_ca">
+                        Xem tất cả →
+                    </a>
+                </div>
+                <div class="Luoi_tai_lieu" id="luoiTaiLieu"></div>
+            </section>
+        </main>
+    </div>
+
+    <script src="../Chung.js"></script>
+    <script src="Trang_chu.js"></script>
+</body>
+</html>

@@ -1,0 +1,201 @@
+/* =====================================================
+   TRANG_CHU.CSS — đơn giản, chỉ % / px
+   ===================================================== */
+
+/* ===== BANNER ===== */
+.Banner_chao_mung {
+    background-color: #eaf4ff;
+    border: 1px solid #d4e7f7;
+    border-radius: 10px;
+    padding: 20px 24px;
+    margin-bottom: 24px;
+}
+
+.Banner_chu h2 {
+    margin: 0 0 6px;
+    font-size: 20px;
+    color: #153e5c;
+}
+
+.Banner_chu p {
+    margin: 0;
+    font-size: 14px;
+    color: #5b7e99;
+}
+
+/* ===== KHỐI DỮ LIỆU ===== */
+.Khoi_du_lieu {
+    margin-bottom: 24px;
+}
+
+.Dau_khoi {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 12px;
+}
+
+.Dau_khoi h3 {
+    margin: 0;
+    font-size: 16px;
+    color: #153e5c;
+}
+
+.Link_xem_tat_ca {
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: bold;
+    color: #3c84ec;
+}
+
+.Link_xem_tat_ca:hover {
+    text-decoration: underline;
+}
+
+/* ===== BÀI THẢO LUẬN ===== */
+.Danh_sach_bai_gon {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.Dong_bai {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 16px;
+    border: 1px solid #dce6ee;
+    border-radius: 8px;
+    background-color: #ffffff;
+}
+
+.Dong_bai:hover {
+    background-color: #f6fafe;
+}
+
+.Noi_dung_chinh {
+    width: 80%;
+}
+
+.Tieu_de_bai {
+    display: block;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+    color: #153e5c;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.Tieu_de_bai:hover {
+    color: #3c84ec;
+}
+
+.Thong_tin_phu {
+    margin: 4px 0 0;
+    font-size: 12px;
+    color: #8499aa;
+}
+
+.Chi_so {
+    display: flex;
+    gap: 12px;
+    font-size: 12px;
+    color: #486b85;
+}
+
+/* ===== TÀI LIỆU ĐỀ XUẤT ===== */
+.Luoi_tai_lieu {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+}
+
+.The_tai_lieu {
+    width: 23%;
+    min-width: 180px;
+    min-height: 120px;
+    padding: 14px;
+    border: 1px solid #dce6ee;
+    border-radius: 8px;
+    background-color: #ffffff;
+    text-decoration: none;
+    color: #153e5c;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;   /* nhãn không bị kéo dài hết thẻ */
+    gap: 8px;
+}
+
+.The_tai_lieu:hover {
+    background-color: #f6fafe;
+}
+
+.Nhan_dinh_dang {
+    display: inline-block;
+    width: auto;
+    padding: 3px 8px;
+    border-radius: 4px;
+    font-size: 11px;
+    font-weight: bold;
+    color: #ffffff;
+    background-color: #8499aa;
+}
+
+.pdf { background-color: #d95353; }
+.doc, .docx { background-color: #3c84ec; }
+.ppt, .pptx { background-color: #e07a38; }
+.xls, .xlsx { background-color: #2a9d62; }
+
+.Ten_tai_lieu_gon {
+    font-size: 14px;
+    font-weight: bold;
+    color: #153e5c;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    max-width: 100%;
+}
+
+.Thong_tin_tai_lieu {
+    font-size: 12px;
+    color: #8499aa;
+}
+
+/* ===== THÔNG BÁO RỖNG ===== */
+.Danh_sach_bai_gon p.rong,
+.Luoi_tai_lieu p.rong {
+    width: 100%;
+    text-align: center;
+    font-size: 14px;
+    color: #8499aa;
+    padding: 16px 0;
+    margin: 0;
+}
+
+.Luoi_tai_lieu p.rong a {
+    color: #3c84ec;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.Luoi_tai_lieu p.rong a:hover {
+    text-decoration: underline;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 760px) {
+    .Dong_bai {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    .Noi_dung_chinh {
+        width: 100%;
+    }
+    .The_tai_lieu {
+        width: 100%;
+        min-width: 0;
+    }
+}
