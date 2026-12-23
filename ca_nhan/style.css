@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 * { box-sizing: border-box; }
 body { margin: 0; background: #f5f9ff; color: #243653; font-family: Arial, sans-serif; }
 button, input { font: inherit; }
@@ -164,4 +164,3 @@ nav.Dieu_huong a:hover, nav.Dieu_huong .Dang_chon { background:#dceeff; color:#2
 .Nut_tron:hover { background:#f0f6fc; }
 .Icon_nho { width:16px; height:16px; object-fit:contain; }
 @media(max-width:700px){ .bo-cuc{flex-direction:column;} .bo-cuc > aside{position:static;width:100%;height:auto;overflow:visible;border-right:0;border-bottom:1px solid #dde9f2;padding:12px;} .Logo_brand{padding-bottom:12px;} nav.Dieu_huong{flex-direction:row;flex-wrap:wrap;gap:6px;} nav.Dieu_huong a{margin-bottom:0;padding:8px 10px;font-size:13px;} .Dang_xuat{margin-top:10px;padding:8px 10px;} .noi-dung{padding:15px;} .Thanh_tren{grid-template-columns:1fr auto;} .O_tim_kiem{grid-column:1;justify-self:stretch;max-width:none;} .Nhom_tien_ich{grid-column:2;} }
->>>>>>> 4976eb3af4722256891577c16762c84b1072e894
