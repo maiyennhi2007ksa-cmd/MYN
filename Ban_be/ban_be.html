@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bạn bè - StudyConnect</title>
+    <link rel="stylesheet" href="ban_be.css">
+</head>
+<body>
+<div class="bo-cuc">
+    <aside>
+        <a class="Logo_brand" href="../Trang_chu/Trang_chu.html"><span class="Icon_brand">🎓</span><span class="Ten_brand">StudyConnect</span></a>
+        <nav class="Dieu_huong">
+            <a href="../Trang_chu/Trang_chu.html"><img src="https://cdn-icons-png.flaticon.com/128/3917/3917014.png" class="Icon_menu" alt=""><span>Trang chủ</span></a>
+            <a href="../Thao_luan/Thao_luan.html"><img src="https://cdn-icons-png.flaticon.com/128/3916/3916603.png" class="Icon_menu" alt=""><span>Thảo luận</span></a>
+            <a href="../Tai_lieu/Tai_lieu.html"><img src="https://cdn-icons-png.flaticon.com/128/3914/3914193.png" class="Icon_menu" alt=""><span>Tài liệu</span></a>
+            <a href="../Ban_be/Ban_be.html" class="Dang_chon"><img src="https://cdn-icons-png.flaticon.com/128/3914/3914353.png" class="Icon_menu" alt=""><span>Bạn bè</span></a>
+            <a href="../Ca_nhan/Ca_nhan.html"><img src="https://cdn-icons-png.flaticon.com/128/3917/3917559.png" class="Icon_menu" alt=""><span>Cá nhân</span></a>
+        </nav>
+        <a href="../Dang_nhap/Dang_nhap.html" class="Dang_xuat" id="nutDangXuat"><img src="https://cdn-icons-png.flaticon.com/128/3917/3917349.png" class="Icon_menu" alt=""><span>Đăng xuất</span></a>
+    </aside>
+
+    <main class="noi-dung">
+        <header class="Thanh_tren">
+            <div class="O_tim_kiem"><span class="Kinh_lup">🔍</span><input id="tim-kiem-nguoi-dung" type="search" placeholder="Tìm kiếm người dùng..."></div>
+            <div class="Nhom_tien_ich"><button type="button" class="Nut_tron" title="Thông báo">🔔</button><a href="../Ca_nhan/Ca_nhan.html" class="Nut_tron" title="Hồ sơ cá nhân"><img src="https://cdn-icons-png.flaticon.com/128/3917/3917559.png" class="Icon_nho" alt=""></a></div>
+        </header>
+
+        <div class="cac-tab">
+            <button class="tab dang-chon" data-tab="loi-moi">Lời mời kết bạn <span id="dem-loi-moi">(2)</span></button>
+            <button class="tab" data-tab="danh-sach">Danh sách bạn bè <span id="dem-ban-be">(5)</span></button>
+            <button class="tab" data-tab="goi-y">Gợi ý kết bạn</button>
+        </div>
+
+        <section id="noi-dung-loi-moi" class="khu-vuc-tab">
+            <div class="tieu-de-khu-vuc"><h1>Lời mời kết bạn</h1><span>Những người muốn kết nối với bạn</span></div>
+            <div id="danh-sach-loi-moi" class="danh-sach-nguoi"></div>
+        </section>
+        <section id="noi-dung-danh-sach" class="khu-vuc-tab an">
+            <div class="tieu-de-khu-vuc"><h1>Danh sách bạn bè</h1><span>Những người bạn đang kết nối</span></div>
+            <div id="danh-sach-ban-be" class="danh-sach-nguoi"></div>
+        </section>
+        <section id="noi-dung-goi-y" class="khu-vuc-tab an">
+            <div class="tieu-de-khu-vuc"><h1>Người có thể bạn quan tâm</h1><span>Khám phá và kết nối với bạn học</span></div>
+            <div id="danh-sach-goi-y" class="danh-sach-nguoi"></div>
+        </section>
+    </main>
+</div>
+<script src="ban_be.js"></script>
+</body>
+</html>
