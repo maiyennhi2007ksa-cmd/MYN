@@ -1,24 +1,19 @@
-const phien = JSON.parse(localStorage.getItem("PhienDangNhap") || "null");
-const nutDangXuat = document.getElementById("nutDangXuat");
+ganDangXuat();
+const phien = layPhien();
 function yeuCauDangNhapCaNhan() {
     alert("Vui lòng đăng nhập để sử dụng chức năng cá nhân!");
     window.location.href = "../Dang_nhap/Dang_nhap.html";
-}
-if (nutDangXuat) {
-    nutDangXuat.querySelector("span").textContent = phien ? "Đăng xuất" : "Đăng nhập";
-    nutDangXuat.addEventListener("click", function(e) {
-        e.preventDefault();
-        if (phien) {
-            localStorage.removeItem("PhienDangNhap");
-            window.location.href = "../Dang_nhap/Dang_nhap.html";
-        }
-        else yeuCauDangNhapCaNhan();
-    });
 }
 
 const nutChinhSua = document.getElementById("nut-chinh-sua");
 const khungChinhSua = document.getElementById("khung-chinh-sua");
 const formHoSo = document.getElementById("form-ho-so");
+const tenHienThi = document.getElementById("ten-hien-thi");
+
+function capNhatTenHienThi(hoTen) {
+    tenHienThi.firstChild.textContent = hoTen + " ";
+    document.querySelector(".anh-ho-so").textContent = hoTen.charAt(0).toUpperCase();
+}
 
 if (!phien) nutChinhSua.textContent = "🔒 Đăng nhập để chỉnh sửa";
 nutChinhSua.addEventListener("click", function() {
@@ -46,7 +41,7 @@ formHoSo.addEventListener("submit", function(suKien) {
         return;
     }
 
-    document.getElementById("ten-hien-thi").innerHTML = `${hoTen} <span class="nhan-hoc-sinh">Học sinh</span>`;
+    capNhatTenHienThi(hoTen);
     document.getElementById("mo-ta-hien-thi").textContent = gioiThieu;
     document.getElementById("email-hien-thi").textContent = email;
     document.getElementById("truong-hien-thi").textContent = truong;
@@ -62,10 +57,13 @@ if (hoSoDaLuu) {
     document.getElementById("nhap-gioi-thieu").value = hoSoDaLuu.gioiThieu;
     document.getElementById("nhap-email").value = hoSoDaLuu.email;
     document.getElementById("nhap-truong").value = hoSoDaLuu.truong;
-    document.getElementById("ten-hien-thi").innerHTML = `${hoSoDaLuu.hoTen} <span class="nhan-hoc-sinh">Học sinh</span>`;
+    capNhatTenHienThi(hoSoDaLuu.hoTen);
     document.getElementById("mo-ta-hien-thi").textContent = hoSoDaLuu.gioiThieu;
     document.getElementById("email-hien-thi").textContent = hoSoDaLuu.email;
     document.getElementById("truong-hien-thi").textContent = hoSoDaLuu.truong;
+} else if (phien) {
+    document.getElementById("nhap-ho-ten").value = phien.hoTen;
+    capNhatTenHienThi(phien.hoTen);
 }
 
 // Số liệu minh họa cho giao diện cá nhân.

@@ -17,22 +17,11 @@ let goiY = [
     { ten: "Phương Linh", moTa: "Học cùng trường", chu: "L" }
 ];
 
-const phien = JSON.parse(localStorage.getItem("PhienDangNhap") || "null");
-const nutDangXuat = document.getElementById("nutDangXuat");
+ganDangXuat();
+const phien = layPhien();
 function yeuCauDangNhapBanBe() {
     alert("Vui lòng đăng nhập để sử dụng chức năng bạn bè!");
     window.location.href = "../Dang_nhap/Dang_nhap.html";
-}
-if (nutDangXuat) {
-    nutDangXuat.querySelector("span").textContent = phien ? "Đăng xuất" : "Đăng nhập";
-    nutDangXuat.addEventListener("click", function(e) {
-        e.preventDefault();
-        if (phien) {
-            localStorage.removeItem("PhienDangNhap");
-            window.location.href = "../Dang_nhap/Dang_nhap.html";
-        }
-        else yeuCauDangNhapBanBe();
-    });
 }
 
 const oTimNguoiDung = document.getElementById("tim-kiem-nguoi-dung");

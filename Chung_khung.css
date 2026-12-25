@@ -1,0 +1,235 @@
+
+* {
+    font-family: Arial, sans-serif;
+    box-sizing: border-box;
+}
+html {
+    height: 100%;
+}
+body {
+    margin: 0;
+    height: 100%;
+    background: #e9f2fa;
+    color: #154569;
+}
+.Khung {
+    display: flex;
+    height: 100%;
+    background: white;
+}
+main {
+    flex: 1;
+    height: 100%;
+    overflow-y: auto;
+    padding: 18px 20px;
+}
+#KhungTrai {
+    width: 220px;
+    height: 100%;
+    overflow-y: auto;
+    background: #f4f8fc;
+    border-right: 1px solid #b5cbd9;
+    padding: 15px 10px;
+    display: flex;
+    flex-direction: column;
+}
+.Logo_brand {
+    display: flex;
+    align-items: center;
+    padding: 5px 8px;
+    margin-bottom: 18px;
+    text-decoration: none;
+}
+.Icon_brand {
+    font-size: 22px;
+    margin-right: 6px;
+}
+.Ten_brand {
+    font-size: 18px;
+    font-weight: bold;
+    color: #154569;
+}
+.Dieu_huong {
+    display: flex;
+    flex-direction: column;
+}
+.Dieu_huong a {
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+    color: #154569;
+    padding: 10px 12px;
+    margin-bottom: 6px;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: bold;
+}
+.Dieu_huong a:hover {
+    background: #eaf4ff;
+    color: #2672e8;
+}
+.Dieu_huong a.Dang_chon {
+    background: #d8e7f5;
+    color: #2672e8;
+}
+.Icon_menu {
+    width: 18px;
+    height: 18px;
+    margin-right: 8px;
+}
+.Dang_xuat {
+    display: flex;
+    align-items: center;
+    margin-top: auto;
+    padding: 10px 12px;
+    color: #d95353;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: bold;
+    border-radius: 6px;
+}
+.Dang_xuat:hover {
+    background: #fdeeee;
+}
+
+button,
+select,
+input[type="text"] {
+    border: 1px solid #b5cbd9;
+    background: white;
+    color: #154569;
+    padding: 7px 10px;
+    border-radius: 5px;
+    font-size: 13px;
+}
+button,
+select {
+    cursor: pointer;
+}
+input:focus,
+textarea:focus,
+select:focus {
+    border-color: #4c8ff3;
+    outline: none;
+}
+
+.Thanh_tren {
+    display: flex;
+    align-items: center;
+    margin-bottom: 18px;
+    flex-wrap: wrap;
+}
+.Tieu_de_trang {
+    margin: 0 15px 6px 0;
+    font-size: 20px;
+    color: #154569;
+}
+.Thanh_tim_kiem {
+    flex: 1;
+    max-width: 460px;
+    margin: 0 auto 6px;
+    display: flex;
+    align-items: center;
+    background: #f4f8fc;
+    border: 1px solid #b5cbd9;
+    border-radius: 6px;
+    padding: 6px 10px;
+}
+.Thanh_tim_kiem span {
+    margin-right: 6px;
+}
+.Thanh_tim_kiem input {
+    width: 100%;
+    border: none;
+    padding: 0;
+    outline: none;
+    background: #f4f8fc;
+    font-size: 13px;
+    color: #154569;
+}
+.Nhom_tien_ich {
+    display: flex;
+    align-items: center;
+    margin-bottom: 6px;
+}
+.Nut_tron {
+    width: 34px;
+    height: 34px;
+    padding: 0;
+    margin-left: 8px;
+    border-radius: 50%;
+    border: 1px solid #b5cbd9;
+    background: #f4f8fc;
+    color: #154569;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 14px;
+}
+.Icon_ho_so {
+    width: 16px;
+    height: 16px;
+}
+.Nut_dang {
+    background: #4c8ff3;
+    color: white;
+    border: 1px solid #2672e8;
+    font-weight: bold;
+    padding: 7px 18px;
+}
+.Anh_dai_dien {
+    width: 36px;
+    height: 36px;
+    margin-right: 10px;
+    border-radius: 50%;
+    border: 1px solid #b5cbd9;
+    background: #d8e7f5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.Bao_rong {
+    width: 100%;
+    text-align: center;
+    font-size: 14px;
+    color: #66849a;
+    padding: 15px 0;
+    margin: 0;
+}
+
+@media (max-width: 700px) {
+    .Khung {
+        flex-direction: column;
+    }
+    #KhungTrai {
+        width: 100%;
+        height: auto;
+        overflow: visible;
+        border-right: 0;
+        border-bottom: 1px solid #b5cbd9;
+        padding: 12px;
+    }
+    .Logo_brand {
+        padding-bottom: 12px;
+    }
+    .Dieu_huong {
+        flex-direction: row;
+        flex-wrap: wrap;
+        gap: 4px;
+    }
+    .Dieu_huong a {
+        margin-bottom: 0;
+        padding: 8px 10px;
+        font-size: 13px;
+    }
+    .Dang_xuat {
+        margin-top: 10px;
+        padding: 8px 10px;
+    }
+    main {
+        height: auto;
+        overflow: visible;
+        padding: 15px;
+    }
+}
