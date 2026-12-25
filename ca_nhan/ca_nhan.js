@@ -1,13 +1,40 @@
+const phien = JSON.parse(localStorage.getItem("PhienDangNhap") || "null");
+const nutDangXuat = document.getElementById("nutDangXuat");
+function yeuCauDangNhapCaNhan() {
+    alert("Vui lòng đăng nhập để sử dụng chức năng cá nhân!");
+    window.location.href = "../Dang_nhap/Dang_nhap.html";
+}
+if (nutDangXuat) {
+    nutDangXuat.querySelector("span").textContent = phien ? "Đăng xuất" : "Đăng nhập";
+    nutDangXuat.addEventListener("click", function(e) {
+        e.preventDefault();
+        if (phien) {
+            localStorage.removeItem("PhienDangNhap");
+            window.location.href = "../Dang_nhap/Dang_nhap.html";
+        }
+        else yeuCauDangNhapCaNhan();
+    });
+}
+
 const nutChinhSua = document.getElementById("nut-chinh-sua");
 const khungChinhSua = document.getElementById("khung-chinh-sua");
 const formHoSo = document.getElementById("form-ho-so");
 
+if (!phien) nutChinhSua.textContent = "🔒 Đăng nhập để chỉnh sửa";
 nutChinhSua.addEventListener("click", function() {
+    if (!phien) {
+        yeuCauDangNhapCaNhan();
+        return;
+    }
     khungChinhSua.classList.toggle("an");
 });
 
 formHoSo.addEventListener("submit", function(suKien) {
     suKien.preventDefault();
+    if (!phien) {
+        yeuCauDangNhapCaNhan();
+        return;
+    }
 
     const hoTen = document.getElementById("nhap-ho-ten").value.trim();
     const gioiThieu = document.getElementById("nhap-gioi-thieu").value.trim();

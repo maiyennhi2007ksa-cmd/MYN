@@ -17,6 +17,24 @@ let goiY = [
     { ten: "Phương Linh", moTa: "Học cùng trường", chu: "L" }
 ];
 
+const phien = JSON.parse(localStorage.getItem("PhienDangNhap") || "null");
+const nutDangXuat = document.getElementById("nutDangXuat");
+function yeuCauDangNhapBanBe() {
+    alert("Vui lòng đăng nhập để sử dụng chức năng bạn bè!");
+    window.location.href = "../Dang_nhap/Dang_nhap.html";
+}
+if (nutDangXuat) {
+    nutDangXuat.querySelector("span").textContent = phien ? "Đăng xuất" : "Đăng nhập";
+    nutDangXuat.addEventListener("click", function(e) {
+        e.preventDefault();
+        if (phien) {
+            localStorage.removeItem("PhienDangNhap");
+            window.location.href = "../Dang_nhap/Dang_nhap.html";
+        }
+        else yeuCauDangNhapBanBe();
+    });
+}
+
 const oTimNguoiDung = document.getElementById("tim-kiem-nguoi-dung");
 let tabHienTai = "loi-moi";
 
@@ -55,11 +73,18 @@ oTimNguoiDung.addEventListener("input", hienThiDanhSach);
 
 document.querySelectorAll(".khu-vuc-tab").forEach(khuVuc => {
     khuVuc.addEventListener("click", function(suKien) {
-        const chapNhan = suKien.target.dataset.chapNhan;
-        const tuChoi = suKien.target.dataset.tuChoi;
-        const ketBan = suKien.target.dataset.ketBan;
-        const nhanTin = suKien.target.dataset.nhanTin;
-        const chiaSe = suKien.target.dataset.chiaSe;
+        const nut = suKien.target.closest("button");
+        if (!nut) return;
+        const chapNhan = nut.dataset.chapNhan;
+        const tuChoi = nut.dataset.tuChoi;
+        const ketBan = nut.dataset.ketBan;
+        const nhanTin = nut.dataset.nhanTin;
+        const chiaSe = nut.dataset.chiaSe;
+
+        if ((chapNhan || tuChoi || ketBan || nhanTin || chiaSe) && !phien) {
+            yeuCauDangNhapBanBe();
+            return;
+        }
 
         if (chapNhan) {
             const nguoi = loiMoi.find(item => item.ten === chapNhan);

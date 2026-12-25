@@ -14,6 +14,24 @@ const locTheLoai = document.getElementById("loc-the-loai");
 const locDinhDang = document.getElementById("loc-dinh-dang");
 const sapXep = document.getElementById("sap-xep-tai-lieu");
 const danhSachDaLuu = JSON.parse(localStorage.getItem("taiLieuDaLuu") || "[]");
+const phien = JSON.parse(localStorage.getItem("PhienDangNhap") || "null");
+const oTimKiemTren = document.getElementById("tim-kiem-tren");
+const nutDangXuat = document.getElementById("nutDangXuat");
+function yeuCauDangNhapTaiLieu() {
+    alert("Vui lòng đăng nhập để sử dụng chức năng tài liệu!");
+    window.location.href = "../Dang_nhap/Dang_nhap.html";
+}
+if (nutDangXuat) {
+    nutDangXuat.querySelector("span").textContent = phien ? "Đăng xuất" : "Đăng nhập";
+    nutDangXuat.addEventListener("click", function(e) {
+        e.preventDefault();
+        if (phien) {
+            localStorage.removeItem("PhienDangNhap");
+            window.location.href = "../Dang_nhap/Dang_nhap.html";
+        }
+        else yeuCauDangNhapTaiLieu();
+    });
+}
 
 function hienThiTaiLieu() {
     let ketQua = danhSachTaiLieu.filter(function(taiLieu) {
@@ -54,11 +72,24 @@ function hienThiTaiLieu() {
     o.addEventListener("input", hienThiTaiLieu);
     o.addEventListener("change", hienThiTaiLieu);
 });
+oTimKiemTren.addEventListener("input", function() {
+    oTimKiem.value = oTimKiemTren.value;
+    hienThiTaiLieu();
+});
+oTimKiem.addEventListener("input", function() {
+    oTimKiemTren.value = oTimKiem.value;
+});
 
 luoiTaiLieu.addEventListener("click", function(suKien) {
-    const tenLuu = suKien.target.dataset.luu;
-    const tenMo = suKien.target.dataset.mo;
-    const tenChiaSe = suKien.target.dataset.chiaSe;
+    const nut = suKien.target.closest("button");
+    if (!nut) return;
+    const tenLuu = nut.dataset.luu;
+    const tenMo = nut.dataset.mo;
+    const tenChiaSe = nut.dataset.chiaSe;
+    if ((tenLuu || tenMo || tenChiaSe) && !phien) {
+        yeuCauDangNhapTaiLieu();
+        return;
+    }
     if (tenLuu) {
         const viTri = danhSachDaLuu.indexOf(tenLuu);
         if (viTri === -1) danhSachDaLuu.push(tenLuu);
@@ -71,11 +102,19 @@ luoiTaiLieu.addEventListener("click", function(suKien) {
 });
 
 document.getElementById("nut-hien-form").addEventListener("click", function() {
+    if (!phien) {
+        yeuCauDangNhapTaiLieu();
+        return;
+    }
     document.getElementById("khung-them-tai-lieu").classList.toggle("an");
 });
 
 document.getElementById("form-tai-lieu").addEventListener("submit", function(suKien) {
     suKien.preventDefault();
+    if (!phien) {
+        yeuCauDangNhapTaiLieu();
+        return;
+    }
     danhSachTaiLieu.unshift({
         ten: document.getElementById("ten-tai-lieu-moi").value,
         moTa: document.getElementById("mo-ta-tai-lieu-moi").value,
