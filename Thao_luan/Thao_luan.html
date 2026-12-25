@@ -2,102 +2,123 @@
 <html lang="vi">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Thảo luận - StudyConnect</title>
     <link rel="stylesheet" href="../Chung_khung.css">
     <link rel="stylesheet" href="Thao_luan.css">
 </head>
 <body>
     <div class="Khung">
-        <aside id="sidebar"></aside>
+        <div id="KhungTrai">
+            <a class="Logo_brand" href="../Trang_chu/Trang_chu.html">
+                <span class="Icon_brand">🎓</span>
+                <span class="Ten_brand">StudyConnect</span>
+            </a>
+            <div class="Dieu_huong">
+                <a href="../Trang_chu/Trang_chu.html">
+                    <img src="https://cdn-icons-png.flaticon.com/128/3917/3917014.png" class="Icon_menu" alt="">
+                    <span>Trang chủ</span>
+                </a>
+                <a href="Thao_luan.html" class="Dang_chon">
+                    <img src="https://cdn-icons-png.flaticon.com/128/3916/3916603.png" class="Icon_menu" alt="">
+                    <span>Thảo luận</span>
+                </a>
+                <a href="../Tai_lieu/Tai_lieu.html">
+                    <img src="https://cdn-icons-png.flaticon.com/128/3914/3914193.png" class="Icon_menu" alt="">
+                    <span>Tài liệu</span>
+                </a>
+                <a href="../Ban_be/Ban_be.html">
+                    <img src="https://cdn-icons-png.flaticon.com/128/3914/3914353.png" class="Icon_menu" alt="">
+                    <span>Bạn bè</span>
+                </a>
+                <a href="../Ca_nhan/Ca_nhan.html">
+                    <img src="https://cdn-icons-png.flaticon.com/128/3917/3917559.png" class="Icon_menu" alt="">
+                    <span>Cá nhân</span>
+                </a>
+            </div>
+            <a href="../Dang_nhap/Dang_nhap.html" class="Dang_xuat" id="nutDangXuat">
+                <img src="https://cdn-icons-png.flaticon.com/128/3917/3917349.png" class="Icon_menu" alt="">
+                <span>Đăng xuất</span>
+            </a>
+        </div>
 
         <main>
-            <header class="Thanh_tren">
+            <div class="Thanh_tren">
                 <h2 class="Tieu_de_trang">Thảo luận</h2>
-                <div class="O_tim_kiem">
+                <div class="Thanh_tim_kiem">
                     <span>🔍</span>
                     <input type="text" id="oTimKiem" placeholder="Tìm kiếm theo tiêu đề, nội dung...">
                 </div>
                 <div class="Nhom_tien_ich">
                     <button type="button" class="Nut_tron" title="Thông báo">🔔</button>
                     <a href="../Ca_nhan/Ca_nhan.html" class="Nut_tron" title="Hồ sơ">
-                        <img src="https://cdn-icons-png.flaticon.com/128/3917/3917559.png" class="Icon_nho" alt="">
+                        <img src="https://cdn-icons-png.flaticon.com/128/3917/3917559.png" class="Icon_ho_so" alt="">
                     </a>
                 </div>
-            </header>
+            </div>
 
-            <section class="Khung_dang_bai" id="khungDangBai">
+            <div class="Khung_dang_bai" id="oKhungDangBai">
                 <div class="Dong_dang">
-                    <div class="Avatar">
-                        <img src="https://cdn-icons-png.flaticon.com/128/3917/3917559.png" class="Icon_nho" alt="">
+                    <div class="Anh_dai_dien">
+                        <img src="https://cdn-icons-png.flaticon.com/128/3917/3917559.png" class="Icon_ho_so" alt="">
                     </div>
                     <div class="O_nhap_bai">
-                        <input type="text" id="tieuDeBai" placeholder="Tiêu đề bài thảo luận...">
-                        <textarea id="noiDungBai" placeholder="Bạn đang nghĩ gì?"></textarea>
+                        <input type="text" id="oTieuDeBai" placeholder="Tiêu đề bài thảo luận...">
+                        <textarea id="oNoiDungBai" placeholder="Bạn đang nghĩ gì?"></textarea>
                     </div>
                 </div>
                 <div class="Cong_cu">
                     <div class="Nhom_tuy_chon">
-                        <input type="text" id="lienKetBai" placeholder="🔗 Dán liên kết ảnh/video (nếu có)" style="width:220px;">
-                        <select id="phamViBai" name="PhamVi">
+                        <input type="text" id="oLienKetBai" placeholder="🔗 Dán liên kết ảnh/video (nếu có)" style="width:220px;">
+                        <select id="oPhamViBai" name="PhamVi">
                             <option value="Public">◎ Công khai</option>
                             <option value="Friends">♧ Bạn bè</option>
                             <option value="Only Me">🔒 Chỉ mình tôi</option>
                         </select>
                     </div>
-                    <button type="button" id="nutDangBai" class="Nut_dang">Đăng</button>
+                    <button type="button" id="oNutDangBai" class="Nut_dang">Đăng</button>
                 </div>
-            </section>
+            </div>
 
-            <section id="khuKiemDuyet" style="display:none;margin-top:20px;">
+            <div id="oKhuKiemDuyet" style="display:none; margin-top:20px;">
                 <div class="Thanh_loc_bai">
                     <h3 class="Tieu_de_muc">Khu vực kiểm duyệt</h3>
-                    <div class="Nhom_tab_loc">
-                        <button type="button" class="Tab_loc Dang_loc" data-kd="cho_duyet">Chờ duyệt</button>
-                        <button type="button" class="Tab_loc" data-kd="bao_cao">Báo cáo chờ xử lý</button>
-                        <button type="button" class="Tab_loc" data-kd="thong_ke">Thống kê</button>
+                    <div class="Nhom_nut_loc">
+                        <button type="button" class="Nut_loc Dang_chon" data-loai="cho_duyet">Chờ duyệt</button>
+                        <button type="button" class="Nut_loc" data-loai="bao_cao">Báo cáo chờ xử lý</button>
+                        <button type="button" class="Nut_loc" data-loai="thong_ke">Thống kê</button>
                     </div>
                 </div>
-                <div id="noiDungKiemDuyet" style="margin-top:14px;"></div>
-            </section>
+                <div id="oNoiDungKiemDuyet" style="margin-top:14px;"></div>
+            </div>
 
-            <section class="Danh_sach_bai_thao_luan" id="danhSachBai">
+            <div class="Danh_sach_bai_thao_luan" id="oDanhSachBai">
                 <div class="Thanh_loc_bai">
                     <h3 class="Tieu_de_muc">Bài viết mới</h3>
-                    <div class="Nhom_tab_loc">
-                        <button type="button" class="Tab_loc Dang_loc">Tất cả</button>
-                        <button type="button" class="Tab_loc">Public</button>
-                        <button type="button" class="Tab_loc">Friends</button>
-                        <button type="button" class="Tab_loc">Only Me</button>
-                    </div>
-                    <select class="Bo_loc_sap_xep" id="boLocSapXep">
-                        <option value="moi_nhat">Mới nhất</option>
-                        <option value="huu_ich">Hữu ích nhất (Like)</option>
-                        <option value="quan_tam">Quan tâm nhiều (Like + Comment)</option>
-                    </select>
                 </div>
-            </section>
+
+                <p class="Bao_rong" id="oBaiRong" style="display:none;">Chưa có bài thảo luận nào phù hợp.</p>
+            </div>
         </main>
     </div>
 
-    <div class="Modal_nen" id="modalSuaBai">
-        <div class="Modal_hop">
+    <div class="Nen_hop_mo" id="oHopSuaBai">
+        <div class="Hop_mo">
             <h3>✏️ Chỉnh sửa bài thảo luận</h3>
             <label>Tiêu đề</label>
-            <input type="text" id="suaTieuDe">
+            <input type="text" id="oSuaTieuDe">
             <label>Nội dung</label>
-            <textarea id="suaNoiDung"></textarea>
+            <textarea id="oSuaNoiDung"></textarea>
             <label>Liên kết đính kèm</label>
-            <input type="text" id="suaLienKet">
+            <input type="text" id="oSuaLienKet">
             <label>Phạm vi</label>
-            <select id="suaPhamVi">
+            <select id="oSuaPhamVi">
                 <option value="Public">◎ Công khai</option>
                 <option value="Friends">♧ Bạn bè</option>
                 <option value="Only Me">🔒 Chỉ mình tôi</option>
             </select>
-            <div class="Modal_nut">
-                <button type="button" id="huySua">Hủy</button>
-                <button type="button" id="luuSua" class="Nut_dang">Lưu</button>
+            <div class="Nut_hop_mo">
+                <button type="button" id="oNutHuySua">Hủy</button>
+                <button type="button" id="oNutLuuSua" class="Nut_dang">Lưu</button>
             </div>
         </div>
     </div>

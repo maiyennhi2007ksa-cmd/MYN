@@ -1,59 +1,27 @@
-// Nếu đã đăng nhập rồi thì vào thẳng Trang chủ
-if (daDangNhap()) {
-    window.location.href = "../Trang_chu/Trang_chu.html";
+if (layPhien() != null) {
+    window.location = "../Trang_chu/Trang_chu.html";
 }
-
-document.getElementById("formDangNhap").addEventListener("submit", function (e) {
-    e.preventDefault();
-
-    var oTenDN = document.getElementById("Ten_dang_nhap");
-    var oMatKhau = document.getElementById("Mat_khau");
-
-    xoaLoi(oTenDN);
-    xoaLoi(oMatKhau);
-
-    var hopLe = true;
-    if (oTenDN.value.trim() === "") {
-        baoLoi(oTenDN, "Tên đăng nhập không được bỏ trống");
-        hopLe = false;
+var bieuMau = document.getElementById("Khung_dang_nhap");
+var loi = document.createElement("p");
+loi.setAttribute("class", "Loi");
+bieuMau.insertBefore(loi, document.querySelector(".Nut_bam"));
+bieuMau.onsubmit = function() {
+    var tenDN = document.getElementById("oNhapTenDangNhap").value.trim();
+    var mk = document.getElementById("oNhapMatKhau").value;
+    if (tenDN == "" || mk == "") {
+        loi.innerText = "Nhập tên đăng nhập và mật khẩu!";
+        return false;
     }
-    if (oMatKhau.value === "") {
-        baoLoi(oMatKhau, "Mật khẩu không được bỏ trống");
-        hopLe = false;
-    }
-    if (!hopLe) return;
+    var ds = layNguoiDung();
+    for (var i = 0; i < ds.length; i++) {
+        if (ds[i].tenDN == tenDN && ds[i].matKhau == mk) {
+            luuPhien(ds[i]);
 
-    var dsNguoiDung = layDSNguoiDung();
-    var nguoiDung = null;
-    for (var i = 0; i < dsNguoiDung.length; i++) {
-        if (dsNguoiDung[i].TenDangNhap.toLowerCase() ===
-            oTenDN.value.trim().toLowerCase()) {
-            nguoiDung = dsNguoiDung[i];
-            break;
+            window.location = "../Trang_chu/Trang_chu.html";
+
+            return false;
         }
     }
-
-    if (!nguoiDung) {
-        baoLoi(oTenDN, "Tài khoản không tồn tại");
-        return;
-    }
-    if (nguoiDung.MatKhau !== oMatKhau.value) {
-        baoLoi(oMatKhau, "Mật khẩu không đúng");
-        return;
-    }
-    if (nguoiDung.TrangThai !== "Hoạt động") {
-        alert("Tài khoản của bạn đã bị khóa.");
-        return;
-    }
-
-    var phien = {
-        MaNguoiDung: nguoiDung.MaNguoiDung,
-        HoTen: nguoiDung.HoTen,
-        TenDangNhap: nguoiDung.TenDangNhap,
-        VaiTro: nguoiDung.VaiTro
-    };
-    localStorage.setItem("PhienDangNhap", JSON.stringify(phien));
-
-    alert("Đăng nhập thành công!");
-    window.location.href = "../Trang_chu/Trang_chu.html";
-});
+    loi.innerText = "Sai tên đăng nhập hoặc mật khẩu!";
+    return false;
+};

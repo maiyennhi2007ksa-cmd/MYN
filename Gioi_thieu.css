@@ -1,153 +1,135 @@
-*{
+* {
     font-family: Arial, sans-serif;
     box-sizing: border-box;
 }
-html{
+html {
     height: 100%;
 }
-body{
+body {
     margin: 0;
-    background-color: #e9f2fa;
-    color: #153e5c;
+    background: #e9f2fa;
+    color: #154569;
     min-height: 100%;
     display: flex;
     flex-direction: column;
 }
-.Dau_trang{
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    padding: 10px 40px;
-    background-color: #ffffff;
-    border-bottom: 1px solid #dde9f2;
-}
-.Logo{
-    display: flex;
-    align-items: center;
-    margin: 0px 10px;
-}
-.Icon_mu_tot_nghiep{
-    font-size: 26px;
-}
-.Chu_StudyConnect{
-    font-size: 20px;
-    font-weight: bold;
-    color: #16446b;
-}
-.Menu_dau{
-    display: flex;
-    margin: 0px 10px;
-    align-items: center;
-}
-.Nut_dang_nhap_ky{
-    padding: 8px 18px;
-    margin: 0px 10px;
-    border-radius: 8px;
-    font-size: 13px;
-    font-weight: bold;
-    text-decoration: none;
-    color: #355d7a;
-    background-color: #f4f8fc;
-    border: 1px solid #dce8f0;
-}
-.Nut_dang_nhap_ky:hover{
-    background-color: #a0c3e6;
-}
-.Phan_giua{
-    text-align: center;
-    padding: 70px 20px 40px;
-    max-width: 900px;
-    margin: 0 auto;
-}
-.Phan_giua h1{
-    font-size: 40px;
-    margin: 0 0 10px;
-    color: #153e5c;
-    line-height: 1.2;
-}
-.Phan_giua > p{
-    font-size: 16px;
-    color: #5b7e99;
-    max-width: 600px;
-    margin: 0 auto 30px;
-    line-height: 1.6;
-}
-.Nut_chuyen_trang{
-    display: flex;
-    margin:10px 10px;
-    justify-content: center;
-}
-.Nut_trang{
-    padding: 10px 30px;
-    border-radius: 10px;
-    font-size: 15px;
-    font-weight: bold;
-    text-decoration: none;
-    display: inline-block;
-    margin: 0px 10px;
-}
-.Trang_chu{
-    background-color: #3c84ec;
-    color: #ffffff;
-}
-.Trang_chu:hover{
-    background-color: #2676d4;
-}
-.Dang_nhap{
-    background-color: #ffffff;
-    color: #3c84ec;
-    border: 2px solid #3c84ec;
-}
-.Dang_nhap:hover {
-    background-color: #eaf4ff;
-}
-.Ghi_chu_duoi_chuyen_trang{
-    font-size: 13px;
-    color: #8499aa;
-    margin-top: 20px;
-}
-.Khoi_tinh_nang{
+.Dau_trang {
     display: flex;
     flex-wrap: wrap;
-    gap:10px;
-    max-width: 980px;
-    margin: 20px auto 30px;
-    padding: 0 20px;
-    width: 100%;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    padding: 12px 25px;
+    background: white;
+    border-bottom: 1px solid #b5cbd9;
 }
-.The_tinh_nang{
-    background-color: #ffffff;
-    border: 1px solid #dce6ee;
-    border-radius: 12px;
-    padding: 28px 22px;
+.Logo {
+    font-size: 20px;
+    font-weight: bold;
+}
+.Menu_dau {
+    display: flex;
+    gap: 10px;
+}
+.Nut_dau {
+    padding: 8px 15px;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: bold;
+    text-decoration: none;
+    color: #154569;
+    background: #f4f8fc;
+    border: 1px solid #b5cbd9;
+}
+.Phan_giua {
+    text-align: center;
+    padding: 50px 20px 25px;
+    max-width: 750px;
+    margin: 0 auto;
+}
+.Phan_giua h1 {
+    font-size: 36px;
+    margin: 0 0 10px;
+}
+.Mo_ta {
+    font-size: 15px;
+    color: #66849a;
+    margin: 0 0 25px;
+}
+.Nut_chuyen {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+}
+.Nut_trang {
+    padding: 10px 25px;
+    border-radius: 6px;
+    font-size: 14px;
+    font-weight: bold;
+    text-decoration: none;
+}
+.Trang_chu {
+    background: #4c8ff3;
+    color: white;
+    border: 2px solid #4c8ff3;
+}
+.Dang_nhap {
+    background: white;
+    color: #4c8ff3;
+    border: 2px solid #4c8ff3;
+}
+.Ghi_chu {
+    font-size: 13px;
+    color: #66849a;
+    margin-top: 15px;
+}
+.Khoi_tinh_nang {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    max-width: 900px;
+    margin: 15px auto 30px;
+    padding: 0 20px;
+}
+.The_tinh_nang {
+    background: white;
+    border: 1px solid #b5cbd9;
+    border-radius: 10px;
+    padding: 20px;
     text-align: center;
     flex: 1;
-    min-width: 260px;
+    min-width: 240px;
 }
-.Icon{
-    font-size: 42px;
-    margin-bottom: 12px;
+.Icon {
+    font-size: 36px;
+    margin-bottom: 10px;
 }
 .The_tinh_nang h3 {
     margin: 0 0 8px;
-    font-size: 17px;
-    color: #153e5c;
 }
 .The_tinh_nang p {
     margin: 0;
     font-size: 13px;
-    color: #5b7e99;
-    line-height: 1.6;
+    color: #66849a;
 }
 .Chan_trang {
     text-align: center;
-    padding: 24px 20px;
-    font-size: 12px;
-    color: #8499aa;
-    margin-top: auto;
-    border-top: 1px solid #dde9f2;
-    background-color: #ffffff;
-}
-.Chan_trang p {
+    padding: 15px;
     margin: 0;
+    margin-top: auto;
+    font-size: 12px;
+    color: #66849a;
+    background: white;
+    border-top: 1px solid #b5cbd9;
+}
+.Nut_dau:hover {
+    background: #d8e7f5;
+}
+.Trang_chu:hover {
+    background: #2672e8;
+    border: 2px solid #2672e8;
+}
+.Dang_nhap:hover {
+    background: #eaf4ff;
 }

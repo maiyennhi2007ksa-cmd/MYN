@@ -2,42 +2,34 @@
 <html lang="vi">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Đăng ký - StudyConnect</title>
     <link rel="stylesheet" href="../Chung_form.css">
 </head>
-<body class="Man_hinh_dang_nhap">
-    <main class="Hop_form Hop_form_rong">
-        <h1 class="Tieu_de_form">🎓 StudyConnect</h1>
-        <p class="MoTa_form">Tạo tài khoản để bắt đầu hành trình học tập</p>
+<body>
+    <div class="Nen_anh">
+        <img src="../Caro_xanh.png" alt="">
+    </div>
+    <div class="Hop_chua">
+        <form id="Khung_dang_ky" class="Nhap_form" novalidate>
+            <h2 class="Tieu_de">🎓 StudyConnect</h2>
+            <p class="Mo_ta">Tạo tài khoản để bắt đầu hành trình học tập</p>
 
-        <form id="formDangKy" novalidate>
-            <label for="Ho_ten" class="Nhan_form">Họ và tên</label>
-            <input type="text" name="Ho_ten" id="Ho_ten"
-                   class="ONhap_form" placeholder="Nhập họ và tên">
+            <label class="Nhan_nhap">Họ và tên</label>
+            <input type="text" id="oNhapHoTen" class="O_nhap" placeholder="Nhập họ và tên">
 
-            <label for="Ten_dang_nhap" class="Nhan_form">Tên đăng nhập</label>
-            <input type="text" name="Ten_dang_nhap" id="Ten_dang_nhap"
-                   class="ONhap_form" placeholder="✉ Nhập tên đăng nhập">
+            <label class="Nhan_nhap">Tên đăng nhập</label>
+            <input type="text" id="oNhapTenDangNhap" class="O_nhap" placeholder="Nhập tên đăng nhập">
 
-            <label for="Mat_khau" class="Nhan_form">Mật khẩu</label>
-            <input type="password" name="Mat_khau" id="Mat_khau"
-                   class="ONhap_form" placeholder="🔒 Nhập mật khẩu (tối thiểu 6 ký tự)">
+            <label class="Nhan_nhap">Mật khẩu</label>
+            <input type="password" id="oNhapMatKhau" class="O_nhap" placeholder="Nhập mật khẩu (tối thiểu 6 ký tự)">
 
-            <button type="submit" class="Nut_form">Đăng ký</button>
+            <button type="submit" class="Nut_bam">Đăng ký</button>
+
+            <p class="Hoac_chon">Hoặc</p>
+            <a href="../Dang_nhap/Dang_nhap.html" class="Duong_dan">Đã có tài khoản? Đăng nhập ngay</a>
         </form>
-
-        <div class="Hoac">
-            <hr><span>Hoặc</span><hr>
-        </div>
-
-        <a href="../Dang_nhap/Dang_nhap.html" class="Link_chuyen">
-            Đã có tài khoản? Đăng nhập ngay
-        </a>
-    </main>
-
-    <footer class="Chan_trang_form">© 2026 StudyConnect — Hệ thống học tập.</footer>
-
+        <p class="Chan_trang">© 2026 StudyConnect - Hệ thống học tập.</p>
+    </div>
     <script src="../Chung.js"></script>
     <script src="Dang_ky.js"></script>
 </body>

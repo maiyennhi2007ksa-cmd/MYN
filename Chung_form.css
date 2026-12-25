@@ -1,153 +1,98 @@
-/* =====================================================
-   CHUNG_FORM.CSS — CSS chung cho Đăng nhập + Đăng ký
-   ===================================================== */
-
 * {
     font-family: Arial, sans-serif;
     box-sizing: border-box;
 }
-
 html {
     height: 100%;
 }
-
-/* ===== BODY NỀN CARO ===== */
-body.Man_hinh_dang_nhap {
-    background-color: #daecfa;
-    color: #154569;
+body {
     margin: 0;
+    height: 100%;
+}
+.Nen_anh {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+}
+.Nen_anh img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.Hop_chua {
     min-height: 100%;
-    background-image:
-        linear-gradient(
-            to right,
-            #b5cbd9 1px,
-            transparent 1px
-        ),
-        linear-gradient(
-            to bottom,
-            #b5cbd9 1px,
-            transparent 1px
-        );
-    background-size: 30px 30px;
     display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: center;
-    padding: 20px 0;
+    padding: 15px;
 }
-
-/* ===== HỘP FORM ===== */
-.Hop_form {
-    background-color: white;
-    width: 390px;
-    padding: 35px;
-    border-radius: 12px;
+.Nhap_form {
+    background: white;
+    width: 100%;
+    max-width: 400px;
+    padding: 30px;
+    border-radius: 10px;
+    border: 3px solid #606192;
+    color: #154569;
 }
-
-.Hop_form_rong {
-    width: 420px;
-}
-
-.Tieu_de_form {
+.Tieu_de {
     text-align: center;
     margin: 0 0 10px;
-    font-size: 28px;
 }
-
-.MoTa_form {
+.Mo_ta {
     text-align: center;
-    margin: 0 0 28px;
     color: #66849a;
     font-size: 14px;
+    margin-bottom: 20px;
 }
-
-.Nhan_form {
-    display: block;
-    margin-bottom: 8px;
+.Nhan_nhap {
     font-weight: bold;
     font-size: 14px;
 }
-
-.ONhap_form {
+.O_nhap {
     width: 100%;
-    height: 42px;
-    border-radius: 8px;
+    padding: 10px;
+    margin: 5px 0 15px;
     border: 1px solid #b5cbd9;
-    padding: 10px 12px;
-    margin-bottom: 18px;
-    outline: none;
-    font-size: 14px;
-    cursor: text;
+    border-radius: 6px;
 }
-
-.ONhap_form:focus {
-    border-color: #4389F5;
-}
-
-.Nut_form {
+.Nut_bam {
     width: 100%;
-    height: 42px;
-    border-radius: 8px;
-    border: none;
-    background-color: #4389F5;
+    padding: 10px;
+    background: #4c8ff3;
     color: white;
+    border: none;
+    border-radius: 6px;
     font-weight: bold;
-    font-size: 15px;
     cursor: pointer;
-    margin-top: 5px;
 }
-
-.Nut_form:hover {
-    background-color: #2672e8;
+.Nut_bam:hover {
+    background: #2672e8;
 }
-
-/* ===== PHẦN "HOẶC" + LINK CHUYỂN TRANG ===== */
-.Hoac {
-    display: flex;
-    align-items: center;
-    gap: 12px;
-    margin: 22px 0;
+.Hoac_chon {
+    text-align: center;
     font-size: 13px;
     color: #66849a;
+    margin: 15px 0 10px;
 }
-
-.Hoac hr {
-    flex: 1;
-    border: none;
-    border-top: 1px solid #d5e0e8;
-}
-
-.Link_chuyen {
+.Duong_dan {
     display: block;
-    text-decoration: none;
+    text-align: center;
     color: #4389F5;
     font-size: 13px;
-    text-align: center;
     font-weight: bold;
+    text-decoration: none;
 }
-
-.Link_chuyen:hover {
-    text-decoration: underline;
-}
-
-.Chan_trang_form {
-    text-align: center;
-    margin-top: 20px;
+.Chan_trang {
     font-size: 12px;
     color: #66849a;
+    margin-top: 15px;
 }
-
-/* ===== THÔNG BÁO LỖI ===== */
-.loi {
+.Loi {
     color: red;
     font-size: 12px;
-}
-
-/* ===== RESPONSIVE ===== */
-@media (max-width: 450px) {
-    .Hop_form,
-    .Hop_form_rong {
-        width: 90%;
-        padding: 25px;
-    }
 }
