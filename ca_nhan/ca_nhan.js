@@ -66,6 +66,22 @@ if (hoSoDaLuu) {
     capNhatTenHienThi(phien.hoTen);
 }
 
-// Số liệu minh họa cho giao diện cá nhân.
-document.getElementById("so-tai-lieu").textContent = 8;
-document.getElementById("so-noi-dung-luu").textContent = 5;
+function capNhatThongKe() {
+    const baiDaDang = phien
+        ? layBai().filter(function(bai) { return bai.tenDN === phien.tenDN; }).length
+        : 0;
+    const taiLieuDaChiaSe = phien
+        ? JSON.parse(localStorage.getItem("dsTaiLieuChiaSe") || "[]")
+            .filter(function(taiLieu) { return taiLieu.tenDN === phien.tenDN; }).length
+        : 0;
+    const noiDungDaLuu = phien
+        ? JSON.parse(localStorage.getItem("taiLieuDaLuu") || "[]").length
+        : 0;
+
+    document.getElementById("so-bai-thao-luan").textContent = baiDaDang;
+    document.getElementById("so-tai-lieu").textContent = taiLieuDaChiaSe;
+    document.getElementById("so-noi-dung-luu").textContent = noiDungDaLuu;
+}
+
+capNhatThongKe();
+window.addEventListener("storage", capNhatThongKe);

@@ -1,4 +1,5 @@
 
+const taiLieuDaChiaSe = JSON.parse(localStorage.getItem("dsTaiLieuChiaSe") || "[]");
 const danhSachTaiLieu = [
     { ten: "Tổng hợp công thức Toán", moTa: "Các công thức quan trọng trong chương trình học.", theLoai: "Toán học", dinhDang: "PDF", dungLuong: "2.5 MB", ngay: 6 },
     { ten: "Bài tập C++ cơ bản", moTa: "Bài tập từ dễ đến khó, có lời giải.", theLoai: "Lập trình", dinhDang: "DOCX", dungLuong: "1.2 MB", ngay: 5 },
@@ -6,7 +7,7 @@ const danhSachTaiLieu = [
     { ten: "Tài liệu KTUT", moTa: "Tài liệu ôn tập môn kỹ thuật.", theLoai: "Kỹ thuật", dinhDang: "PPTX", dungLuong: "3.4 MB", ngay: 3 },
     { ten: "Tài liệu Đại số", moTa: "Tóm tắt lý thuyết và bài tập.", theLoai: "Toán học", dinhDang: "PDF", dungLuong: "2.1 MB", ngay: 2 },
     { ten: "Đề thi giữa kỳ", moTa: "Đề thi giữa kỳ để tham khảo.", theLoai: "Lập trình", dinhDang: "DOCX", dungLuong: "1.6 MB", ngay: 1 }
-];
+].concat(taiLieuDaChiaSe);
 
 const luoiTaiLieu = document.getElementById("luoi-tai-lieu");
 const oTimKiem = document.getElementById("tim-kiem-tai-lieu");
@@ -104,13 +105,18 @@ document.getElementById("form-tai-lieu").addEventListener("submit", function(suK
         yeuCauDangNhapTaiLieu();
         return;
     }
-    danhSachTaiLieu.unshift({
+    const taiLieuMoi = {
         ten: document.getElementById("ten-tai-lieu-moi").value,
         moTa: document.getElementById("mo-ta-tai-lieu-moi").value,
         theLoai: document.getElementById("the-loai-tai-lieu-moi").value,
         dinhDang: document.getElementById("dinh-dang-tai-lieu-moi").value,
-        dungLuong: "Mới chia sẻ", ngay: Date.now()
-    });
+        dungLuong: "Mới chia sẻ",
+        ngay: Date.now(),
+        tenDN: phien.tenDN
+    };
+    taiLieuDaChiaSe.unshift(taiLieuMoi);
+    danhSachTaiLieu.unshift(taiLieuMoi);
+    localStorage.setItem("dsTaiLieuChiaSe", JSON.stringify(taiLieuDaChiaSe));
     this.reset();
     hienThiTaiLieu();
     alert("Chia sẻ tài liệu thành công!");
