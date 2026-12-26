@@ -1,9 +1,8 @@
-
 .Khung_dang_bai {
     border: 1px solid #b5cbd9;
     border-radius: 8px;
     padding: 12px;
-    background: #f4f8fc;
+    background: #edf5fc;
 }
 .Dong_dang {
     display: flex;
@@ -16,7 +15,7 @@
     width: 100%;
     margin-bottom: 8px;
 }
-textarea{
+textarea {
     width: 100%;
     height: 80px;
     padding: 8px 10px;
@@ -66,51 +65,4 @@ textarea{
     border-radius: 12px;
     background: #f4f8fc;
     font-size: 12px;
-}
-.Nut_loc.Dang_chon {
-    background: #4c8ff3;
-    border-color: #2672e8;
-    color: white;
-    font-weight: bold;
-}
-.Nen_hop_mo {
-    position: fixed;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 100%;
-    background: #d8e7f5;
-    display: none;
-    align-items: center;
-    justify-content: center;
-}
-.Hop_mo {
-    width: 450px;
-    max-width: 90%;
-    background: white;
-    border: 1px solid #b5cbd9;
-    border-radius: 8px;
-    padding: 16px;
-}
-.Hop_mo h3 {
-    margin: 0 0 10px;
-    font-size: 16px;
-}
-.Hop_mo label {
-    display: block;
-    margin: 10px 0 4px;
-    font-size: 13px;
-    font-weight: bold;
-}
-.Hop_mo input,
-.Hop_mo select {
-    width: 100%;
-}
-.Nut_hop_mo {
-    display: flex;
-    justify-content: flex-end;
-    margin-top: 12px;
-}
-.Nut_hop_mo button {
-    margin-left: 6px;
 }

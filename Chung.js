@@ -78,6 +78,10 @@ function layBai() {
     var dong = chuoi.split("###");
     for (var i = 0; i < dong.length; i++) {
         var cot = dong[i].split("|");
+        var tt = "da_duyet";
+        if (cot.length > 8 && cot[8] != "") {
+            tt = cot[8];
+        }
         var bai = {
             tacGia: cot[0],
             tenDN: cot[1],
@@ -86,19 +90,21 @@ function layBai() {
             phamVi: cot[4],
             lienKet: cot[5],
             thich: cot[6],
-            binhLuan: cot[7]
+            binhLuan: cot[7],
+            trangThai: tt
         };
         ds.push(bai);
     }
     return ds;
 }
+
 function luuBai(ds) {
     var chuoi = "";
     for (var i = 0; i < ds.length; i++) {
         var bai = ds[i];
         var dong = bai.tacGia + "|" + bai.tenDN + "|" + bai.tieuDe + "|" +
                    bai.noiDung + "|" + bai.phamVi + "|" + bai.lienKet + "|" +
-                   bai.thich + "|" + bai.binhLuan;
+                   bai.thich + "|" + bai.binhLuan + "|" + bai.trangThai;
         if (i == 0) {
             chuoi = dong;
         } else {

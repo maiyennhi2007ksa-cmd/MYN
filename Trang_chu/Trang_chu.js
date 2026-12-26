@@ -10,6 +10,9 @@ function hienBai() {
     var noiDungHien = "";
     for (var i = ds.length - 1; i >= 0; i--) {
         var bai = ds[i];
+        if (bai.trangThai != "da_duyet") {
+            continue;
+        }
         if (phien == null && bai.phamVi != "Public") {
             continue;
         }
