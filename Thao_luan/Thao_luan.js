@@ -150,7 +150,6 @@ function hienKiemDuyet() {
     var ds = layBai();
     var vungKD = document.getElementById("oNoiDungKiemDuyet");
     var kq = "";
-
     if (loaiKD == "cho_duyet") {
         for (var i = ds.length - 1; i >= 0; i--) {
             if (ds[i].trangThai == "cho_duyet") {
@@ -183,15 +182,12 @@ function hienKiemDuyet() {
              '<p>Chờ duyệt: ' + choDuyet + '</p>' +
              '</div>';
     }
-
     vungKD.innerHTML = kq;
 }
-
 function hienBai() {
     var ds = layBai();
     var tu = oTim.value.trim().toLowerCase();
     var noiDungHien = "";
-
     for (var i = ds.length - 1; i >= 0; i--) {
         var bai = ds[i];
         if (bai.trangThai != "da_duyet") {
@@ -206,7 +202,6 @@ function hienBai() {
         if (tu != "" && bai.tieuDe.toLowerCase().includes(tu) == false && bai.noiDung.toLowerCase().includes(tu) == false) {
             continue;
         }
-
         if (i == vtSua) {
             noiDungHien = noiDungHien +
                 '<div style="border:1px solid #b5cbd9; border-radius:5px; padding:10px; margin-bottom:10px; background:#f4f8fc;">' +
@@ -223,7 +218,6 @@ function hienBai() {
                 '</div>';
             continue;
         }
-
         var nutSuaXoa = "";
         if (phien != null && phien.tenDN == bai.tenDN) {
             nutSuaXoa = '<button type="button" onclick="moSua(' + i + ')">Sửa</button>';
@@ -231,7 +225,6 @@ function hienBai() {
         if (phien != null && (phien.tenDN == bai.tenDN || phien.vaiTro == "2")) {
             nutSuaXoa = nutSuaXoa + '<button type="button" onclick="xoaBai(' + i + ')">Xóa</button>';
         }
-
         var chuoiBL = "";
         if (bai.binhLuan != "") {
             var mangBL = bai.binhLuan.split(";;");
@@ -239,18 +232,15 @@ function hienBai() {
                 chuoiBL = chuoiBL + "<p>- " + mangBL[j] + "</p>";
             }
         }
-
         var oBL = "";
         if (phien != null) {
             oBL = '<input type="text" id="bl_' + i + '" placeholder="Bình luận...">' +
                   '<button type="button" onclick="guiBL(' + i + ')">Gửi</button>';
         }
-
         var theLienKet = "";
         if (bai.lienKet != "") {
             theLienKet = '<p><a href="' + bai.lienKet + '" target="_blank">' + bai.lienKet + '</a></p>';
         }
-
         noiDungHien = noiDungHien +
             '<div style="border:1px solid #b5cbd9; border-radius:5px; padding:10px; margin-bottom:10px; background:#fafcff;">' +
             '<h4 style="font-size:20px;">Tiêu đề: ' + bai.tieuDe + '</h4>' +

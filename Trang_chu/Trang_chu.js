@@ -27,12 +27,12 @@ function hienBai() {
             theLienKet = '<p><a href="' + bai.lienKet + '" target="_blank">' + bai.lienKet + '</a></p>';
         }
         noiDungHien = noiDungHien +
-            '<div style="border:1px solid #b5cbd9; padding:10px; margin-bottom:10px; background:white;">' +
-            '<h4>' + bai.tieuDe + '</h4>' +
-            '<p><b>' + bai.tacGia + '</b> (' + bai.phamVi + ')</p>' +
-            '<p>' + bai.noiDung + '</p>' +
+            '<div style="border:1px solid #b5cbd9; border-radius:8px; padding:12px 15px; margin-bottom:12px; background:#fafcff;">' +
+            '<h4 style="margin:0 0 6px; font-size:17px; color:#154569;">' + bai.tieuDe + '</h4>' +
+            '<p style="margin:0 0 8px; font-size:12px; color:#66849a;"><b>' + bai.tacGia + '</b> (' + bai.phamVi + ')</p>' +
+            '<p style="margin:0 0 8px; font-size:14px; color:#154569;">' + bai.noiDung + '</p>' +
             theLienKet +
-            '<p>Thích: ' + (bai.thich.split("[").length - 1) +
+            '<p style="margin:8px 0 0; font-size:12px; color:#66849a; border-top:1px solid #e0ebf2; padding-top:8px;">Thích: ' + (bai.thich.split("[").length - 1) +
             ' | Bình luận: ' + demMuc(bai.binhLuan, ";;") + '</p>' +
             '</div>';
     }
